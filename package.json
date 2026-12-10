@@ -1,0 +1,31 @@
+{
+  "name": "@ajrossini/pi-cl-test-matrix",
+  "version": "0.1.0",
+  "description": "Multi-implementation Common Lisp test runner for pi: runs the test suite across SBCL/ECL/CCL/ABCL and reports a parsed PASS/FAIL matrix.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "common-lisp",
+    "lisp",
+    "testing",
+    "extension"
+  ],
+  "license": "MIT",
+  "author": "AJ Rossini <blindglobe@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blindglobe/pi-cl-test-matrix.git"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/cl-test-matrix/index.ts"
+    ]
+  }
+}
