@@ -66,10 +66,10 @@ pi-cl-test-matrix/
         └── runner.ts     # binary resolution, artifact purge, run + parse
 ```
 
-Companion packages: [pi-cl-parens](../pi-cl-parens) (paren balance),
-[pi-cl-package-lint](../pi-cl-package-lint) (portability rules),
-[pi-cl-reload](../pi-cl-reload) (one-shot compile check),
-[pi-cl-repl](../pi-cl-repl) (persistent session) — together they catch
+Companion packages: [pi-cl-parens](https://github.com/blindglobe/pi-cl-parens) (paren balance),
+[pi-cl-package-lint](https://github.com/blindglobe/pi-cl-package-lint) (portability rules),
+[pi-cl-reload](https://github.com/blindglobe/pi-cl-reload) (one-shot compile check),
+[pi-cl-repl](https://github.com/blindglobe/pi-cl-repl) (persistent session) — together they catch
 structural, stylistic, and behavioral regressions.
 
 ## License
