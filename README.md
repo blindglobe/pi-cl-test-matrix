@@ -66,9 +66,11 @@ pi-cl-test-matrix/
         └── runner.ts     # binary resolution, artifact purge, run + parse
 ```
 
-Companion packages: [pi-cl-parens](../pi-cl-parens) (paren balance) and
-[pi-cl-package-lint](../pi-cl-package-lint) (portability rules) —
-together they catch structural, stylistic, and behavioral regressions.
+Companion packages: [pi-cl-parens](../pi-cl-parens) (paren balance),
+[pi-cl-package-lint](../pi-cl-package-lint) (portability rules),
+[pi-cl-reload](../pi-cl-reload) (one-shot compile check),
+[pi-cl-repl](../pi-cl-repl) (persistent session) — together they catch
+structural, stylistic, and behavioral regressions.
 
 ## License
 
